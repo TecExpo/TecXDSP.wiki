@@ -89,4 +89,4 @@ kubectl apply -f kubernetes/monitoring/loki-config.yaml
 - **Integrating AI-driven auto-scaling with KEDA**
 - **Expanding decentralized identity (DID) for secure FL**
 
-Join the project and contribute via our **[[GitHub Repository](https://github.com/TecExpo/TecXDSP)]**!
+Join the project and contribute via our **[GitHub Repository](https://github.com/TecExpo/TecXDSP)]**!
